@@ -5,13 +5,8 @@ Homebrew tap for [Pulse](https://github.com/ANSHSINGH050404/Pulse), a Linux syst
 ## Install
 
 ```sh
-brew install ANSHSINGH050404/pulse/pulse
-```
-
-Or tap and install separately:
-
-```sh
 brew tap ANSHSINGH050404/pulse
+brew trust ANSHSINGH050404/pulse
 brew install pulse
 ```
 
